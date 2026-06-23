@@ -1035,7 +1035,7 @@ flowchart TB
 | **Composition** | `Health` on player & enemies | Reusable HP without inheritance |
 | **Observer (C# event)** | `Health.OnDeath` | Decouple death from consequences |
 | **Coroutine state loop** | `WaveManager` | Timed wave spawning without Update clutter |
-| **Polling** | `HealthUI`, `ScoreUI` | Simple UI updates (could be improved) |
+| **Polling** | `HealthUI`, `ScoreUI` | Simple UI updates (could be improved) 
 
 ---
 
